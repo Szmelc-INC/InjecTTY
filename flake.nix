@@ -12,7 +12,7 @@
       packages = forAllSystems (pkgs: rec {
         injectty = pkgs.stdenv.mkDerivation {
           pname = "injectty";
-          version = "0-unstable-${self.shortRev or self.dirtyShortRev or "dirty"}";
+          version = "1.0.0-unstable-${self.shortRev or self.dirtyShortRev or "dirty"}";
           src = ./.;
           nativeBuildInputs = [ pkgs.gcc ];
           buildPhase = ''
